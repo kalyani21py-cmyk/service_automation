@@ -1,0 +1,17 @@
+'''
+
+👉 ISO file = a disk image file that follows the ISO 9660 standard.
+
+An ISO file is mainly used to store, distribute, and install software or operating systems.
+
+The full form of ISO is International Organization for Standardization.
+
+'''
+
+
+IOS-XR Software Image Placeholder
+Version: 7.9.2
+Platform: ASR9k
+Build: NDA-AUTO-E2E-TEST
+
+This file is used for automated software update testing on NETWORK_MANAGE.

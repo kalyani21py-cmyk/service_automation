@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.2 on win32)" generated="2026-06-24T11:13:59.475315" rpa="false" schemaversion="5">
+<suite id="s1" name="Nda Ui Regresion" source="C:\Users\hp\Desktop\msc technology\11_TASKS\June-13-2026\AUTOMATION\Service_AUTO\test_suites\nda_ui_regresion.robot">
+<test id="s1-t1" name="Install Software ON IOSXR" line="9">
+<kw name="Login NDA Application" owner="nda_ui_keywords">
+<kw name="Login Nda" owner="software_lib">
+<msg time="2026-06-24T11:14:01.047257" level="INFO">====== WebDriver manager ======</msg>
+<msg time="2026-06-24T11:14:10.907865" level="INFO">Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version</msg>
+<msg time="2026-06-24T11:14:11.959002" level="INFO">====== WebDriver manager ======</msg>
+<msg time="2026-06-24T11:14:18.342850" level="INFO">Driver [C:\Users\hp\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version</msg>
+<doc>Login to the NDA application and open Software Update.</doc>
+<status status="PASS" start="2026-06-24T11:14:01.021947" elapsed="33.419282"/>
+</kw>
+<status status="PASS" start="2026-06-24T11:14:01.020595" elapsed="33.420977"/>
+</kw>
+<kw name="Install IOSXR Image" owner="nda_ui_keywords">
+<kw name="Install Software On Iosxr" owner="software_lib">
+<doc>Install software on IOSXR devices.</doc>
+<status status="PASS" start="2026-06-24T11:14:34.443423" elapsed="25.823825"/>
+</kw>
+<status status="PASS" start="2026-06-24T11:14:34.442567" elapsed="25.824998"/>
+</kw>
+<kw name="Close NDA Application" owner="nda_ui_keywords">
+<kw name="Close Browser" owner="software_lib">
+<doc>Close the browser if it is open</doc>
+<status status="PASS" start="2026-06-24T11:15:00.269107" elapsed="15.394354"/>
+</kw>
+<status status="PASS" start="2026-06-24T11:15:00.268394" elapsed="15.395305"/>
+</kw>
+<status status="PASS" start="2026-06-24T11:14:01.019185" elapsed="74.646061"/>
+</test>
+<status status="PASS" start="2026-06-24T11:13:59.479806" elapsed="76.201790"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Nda Ui Regresion" id="s1" pass="1" fail="0" skip="0">Nda Ui Regresion</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
